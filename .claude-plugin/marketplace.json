@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "actually-useful-ai-raspberry-pi",
+  "description": "Raspberry Pi development companion for Claude Code",
+  "owner": {
+    "name": "Luke Steuber",
+    "email": "luke@lukesteuber.com"
+  },
+  "plugins": [
+    {
+      "name": "raspberry-pi",
+      "source": "./",
+      "description": "Raspberry Pi development companion — GPIO, sensors, protocols, fleet management, and embedded Linux for Pi 4/5, Pico, and Zero",
+      "version": "1.0.0",
+      "category": "hardware",
+      "homepage": "https://github.com/actually-useful-ai/raspberry-pi"
+    }
+  ]
+}

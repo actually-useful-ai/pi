@@ -1,0 +1,24 @@
+{
+  "name": "raspberry-pi",
+  "version": "1.0.0",
+  "description": "Raspberry Pi development companion — GPIO, sensors, protocols, fleet management, and embedded Linux for Pi 4/5, Pico, and Zero",
+  "author": {
+    "name": "Luke Steuber",
+    "url": "https://github.com/lukeslp"
+  },
+  "homepage": "https://github.com/actually-useful-ai/raspberry-pi",
+  "repository": "https://github.com/actually-useful-ai/raspberry-pi",
+  "license": "MIT",
+  "keywords": [
+    "raspberry-pi",
+    "gpio",
+    "embedded",
+    "sensors",
+    "iot",
+    "micropython",
+    "pico",
+    "linux",
+    "fleet-management",
+    "hardware"
+  ]
+}
