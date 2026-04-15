@@ -8,12 +8,12 @@
   },
   "plugins": [
     {
-      "name": "raspberry-pi",
+      "name": "pi",
       "source": "./",
       "description": "Raspberry Pi development companion — GPIO, sensors, protocols, fleet management, and embedded Linux for Pi 4/5, Pico, and Zero",
       "version": "1.0.0",
       "category": "hardware",
-      "homepage": "https://github.com/actually-useful-ai/raspberry-pi"
+      "homepage": "https://github.com/actually-useful-ai/pi"
     }
   ]
 }

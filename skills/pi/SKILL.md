@@ -1,5 +1,5 @@
 ---
-name: raspberry-pi
+name: pi
 description: "Raspberry Pi development companion. Hardware setup, GPIO, sensors, protocols, system configuration, fleet management, MicroPython, Docker, and camera. Covers Pi 4, Pi 5, Pico, Pico W, and Zero 2W."
 allowed-tools: Read, Grep, Glob, Bash, Agent, WebSearch, WebFetch
 ---

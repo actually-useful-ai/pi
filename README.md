@@ -5,7 +5,7 @@ A Claude Code plugin for Raspberry Pi development. Provides hardware reference, 
 ## Install
 
 ```bash
-claude plugin add actually-useful-ai/raspberry-pi
+claude plugin add actually-useful-ai/pi
 ```
 
 ## What You Get
