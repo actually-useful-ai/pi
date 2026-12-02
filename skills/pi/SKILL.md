@@ -436,7 +436,7 @@ journalctl -u sensor-logger -f    # Follow logs
 Type=notify
 WatchdogSec=60
 ```
-Then in Python:
+Define `do_work()` for the workload before using this Python pattern:
 ```python
 import sdnotify
 n = sdnotify.SystemdNotifier()
@@ -600,6 +600,7 @@ while True:
 
 ```python
 # Blink — Pico W (LED is on the WiFi chip)
+import machine
 import network
 import time
 
@@ -731,6 +732,7 @@ picam2.stop()
 # Video recording
 from picamera2 import Picamera2
 from picamera2.encoders import H264Encoder
+import time
 
 picam2 = Picamera2()
 config = picam2.create_video_configuration(main={"size": (1920, 1080)})
