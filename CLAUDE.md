@@ -1,6 +1,6 @@
-# raspberry-pi
+# pi
 
-Claude Code plugin for Raspberry Pi development. One command (`/raspberry-pi`), one specialist agent (`@cadence`), and a comprehensive skill covering hardware, protocols, sensors, and fleet management.
+Claude Code plugin for Raspberry Pi development. One command (`/pi`), one specialist agent (`@cadence`), and a skill covering hardware, protocols, sensors, and fleet management.
 
 ## Structure
 
@@ -8,10 +8,10 @@ Claude Code plugin for Raspberry Pi development. One command (`/raspberry-pi`), 
 .claude-plugin/          Plugin metadata
 agents/
   cadence.md             Hardware specialist (color: yellow)
-skills/raspberry-pi/
+skills/pi/
   SKILL.md               Full Pi reference (GPIO, sensors, protocols, fleet, MicroPython, Docker)
 commands/
-  raspberry-pi.md        /raspberry-pi entry point
+  pi.md                  /pi entry point
 ```
 
 ## What It Covers
